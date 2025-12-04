@@ -1,0 +1,31 @@
+```python
+import random
+
+# Generate a random list of 10 numbers between 1 and 100
+random_list = [random.randint(1, 100) for _ in range(10)]
+print(random_list)
+
+# Shuffle the list
+random.shuffle(random_list)
+print(random_list)
+
+# Sort the list in ascending order
+random_list.sort()
+print(random_list)
+
+# Find the maximum and minimum values in the list
+max_val = max(random_list)
+min_val = min(random_list)
+print(f"Max value: {max_val}, Min value: {min_val}")
+
+# Calculate the sum of all numbers in the list
+sum_val = sum(random_list)
+print(f"Sum of all numbers: {sum_val}")
+
+# Check if a specific number is in the list
+num_to_check = 50
+if num_to_check in random_list:
+    print(f"{num_to_check} is in the list.")
+else:
+    print(f"{num_to_check} is not in the list.")
+```
